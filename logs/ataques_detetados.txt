@@ -1,0 +1,19 @@
+=== MINI-IDS ATIVO NA PLACA enp0s8 ===
+Sentinela ativa! A suportar Trunks 802.1Q. A aguardar tráfego...
+
+[INFO] Pacote ICMP (Ping) intercetado! De 192.168.100.50 para 10.0.20.50
+[INFO] Pacote ICMP (Ping) intercetado! De 10.0.20.50 para 192.168.100.50
+[INFO] Pacote ICMP (Ping) intercetado! De 192.168.100.50 para 10.0.20.50
+[INFO] Pacote ICMP (Ping) intercetado! De 10.0.20.50 para 192.168.100.50
+[INFO] Pacote ICMP (Ping) intercetado! De 192.168.100.50 para 10.0.20.50
+[INFO] Pacote ICMP (Ping) intercetado! De 10.0.20.50 para 192.168.100.50
+[INFO] Pacote ICMP (Ping) intercetado! De 192.168.100.50 para 10.0.20.50
+[INFO] Pacote ICMP (Ping) intercetado! De 10.0.20.50 para 192.168.100.50
+[INFO] Pacote ICMP (Ping) intercetado! De 192.168.100.50 para 10.0.20.50
+[INFO] Pacote ICMP (Ping) intercetado! De 10.0.20.50 para 192.168.100.50
+
+[ALERTA] Conexao (SYN) para porto 22 detetada! IP: 10.0.20.1
+  >>> [CRÍTICO] Tentativa de acesso SSH na interface!
+[ALERTA] Conexao (SYN) para porto 22 detetada! IP: 10.0.20.1
+  >>> [CRÍTICO] Tentativa de acesso SSH na interface!
+
