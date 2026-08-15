@@ -34,9 +34,9 @@ Below are the practical results of the NIDS intercepting live traffic from the G
 ### 1. ICMP Sweep Detection (Ping)
 The VPCS attacker attempts to discover the DMZ server via ICMP Echo requests. The NIDS instantly intercepts and logs the flow in real-time.
 
-[▶️ Watch the Ping Detection Video](assets/demo_ping.mp4)
+<video src="assets/demo_ping.mp4" controls="controls" width="100%"></video>
 
 ### 2. Critical SSH Access Attempt
 The Cisco Router is used as an attack vector to initiate an unauthorized SSH connection (`ssh -l admin 10.0.20.50`). The NIDS successfully decodes the TCP SYN packet and raises a critical alert on the terminal.
 
-[▶️ Watch the SSH Alert Video](assets/demo_ssh.mp4)
+<video src="assets/demo_ssh.mp4" controls="controls" width="100%"></video>
